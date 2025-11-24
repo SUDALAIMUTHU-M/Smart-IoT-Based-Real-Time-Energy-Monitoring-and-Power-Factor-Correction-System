@@ -1,0 +1,2 @@
+# Smart-IoT-Based-Real-Time-Energy-Monitoring-and-Power-Factor-Correction-System
+A complete hardware and software solution for monitoring electrical parameters in real time and automatically improving Power Factor (PF) using capacitor banks. The system uses ESP32, PZEM-004T V3, IoT connectivity, relay control, OLED display, and buzzer alerts to provide an efficient and safe energy management platform.
